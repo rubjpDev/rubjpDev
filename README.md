@@ -1,53 +1,30 @@
-# Hey, I'm Rubén 👋
+# Rubén Juárez
 
-**Backend engineer. 4 years building distributed Java systems at enterprise scale.**
-Now pushing into **AI augmented engineering**, multi agent development pipelines, MCP servers and deliberately pivoting my tooling toward **Go & Python**.
+Software engineer with almost five years of experience building Java and Spring Boot microservices on AWS for large clients in banking, retail and energy. I like working deep in the bones of a system, from how it holds up under load to whether it actually solves the problem it was built for.
 
-I'm looking for end to end ownership where backend decisions shape the product, not just close tickets.
+Right now I work in a regulated banking environment for a UK bank. I lead vulnerability and obsolescence remediation across Spring Boot and Node.js services, from triage to patched releases. I solve production incidents by correlating metrics, logs and traces. I also maintain my team's AI tooling repo, which includes a plugin that fixes CVEs with minimal upgrades instead of rewrites.
 
----
+Before that I worked for a global retailer. I rebuilt ticket status logging as an event-driven design, saving 5-6 hours per feature, and built Kafka pipelines that removed data inconsistencies between services.
 
-## 🔨 Featured work
+## What I'm building
 
-| Project | What it shows |
-|---|---|
-| **[subtrack](https://github.com/rubjpDev/subtrack)** | Read + write **MCP server over a Go backend**. The MCP layer stays thin and language-agnostic, all business logic lives in the API and exposes **seven task-shaped tools** instead of a 1:1 endpoint mirror. Constant time API-key auth, money as integer cents, schema only in migrations. <br>`Go (net/http) · pgx · PostgreSQL 16 · FastMCP · Docker` |
-| **[claude-sdd-harness](https://github.com/rubjpDev/claude-sdd-harness)** | **Spec driven multi agent harness for Claude Code**: orchestrator → spec_creator → coder → validator, EARS requirements, state on disk instead of the chat, a two lane system to control token cost, and a human approval gate before any code. Forked from Bettatech's subagent example and extended. An adapted version runs in production at my day job. <br>`Claude Code · subagents · hooks · POSIX shell` |
-| **[order-matching-engine](https://github.com/rubjpDev/order-matching-engine)** | **Limit order book in pure Kotlin, no frameworks, no I/O.** Price time priority matching, O(1) hot path operations on TreeMap/ArrayDeque, `@JvmInline` value classes for zero allocation semantic types, immutable orders, and a reverse index for O(1) cancels. <br>`Kotlin 2.1 · JVM · algorithms & data structures` |
-| **[event-aggregator-service](https://github.com/rubjpDev/event-aggregator-service)** | Backend microservice consuming an **unreliable external XML provider** while guaranteeing zero downtime reads: scheduled sync with retry logic, manual cache-aside on Redis backed by PostgreSQL, decisions documented as ADRs. <br>`Java 25 · Spring Boot 3.5 · Redis · PostgreSQL · Micrometer Tracing · Docker` |
+**[k0ntrol](https://github.com/rubjpDev/k0ntrol)** is an open-source harness for coding agents. A harness is the code around the model that decides what runs next and checks the work. Version 0.1.0 is [on PyPI](https://pypi.org/project/k0ntrol-cli/). You plan the work with an agent. k0 builds it one ticket at a time, test-first, has it reviewed twice and opens a pull request. A LangGraph workflow, not a supervisor model, decides which agent runs next, and you decide what merges. I keep the design decisions as [ADRs](https://github.com/rubjpDev/k0ntrol/tree/main/docs/adr).
 
----
+```sh
+uv tool install "k0ntrol-cli[openai]"
+```
 
-## 🧰 Stack
+## Other things I've built
 
-![Java](https://img.shields.io/badge/Java_8--21-437291?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat&logo=springboot&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+- **[claude-sdd-harness](https://github.com/rubjpDev/claude-sdd-harness)**: the spec-driven multi-agent prototype k0ntrol grew out of. An adapted version was used on a client project to standardize delivery.
+- **[subtrack](https://github.com/rubjpDev/subtrack)**: an MCP server over a Go API. It exposes seven task-shaped tools instead of mirroring each endpoint, and the MCP layer holds no business logic.
+- **[order-matching-engine](https://github.com/rubjpDev/order-matching-engine)**: a limit order book in pure Kotlin, with price-time priority and O(1) cancels through a reverse index.
+- **[event-aggregator-service](https://github.com/rubjpDev/event-aggregator-service)**: a Spring Boot service that keeps serving reads while its XML provider is down. It combines a scheduled sync with retries and a Redis cache-aside over PostgreSQL.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+## Next
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+My next step is AI systems that run in production on the same software fundamentals: tests, observability and small, reviewable changes.
 
-**Architecture & AI** · Hexagonal Architecture · DDD · Event Driven Architecture · REST API design · MCP · Multi agent orchestration
+Day to day: Java, Spring Boot, Node.js, Kafka, PostgreSQL, Redis, AWS, Kubernetes, OpenShift and Dynatrace. For my own tools: Python and Go. Courses: Anthropic MCP (basic and advanced), Confluent Data Streaming Engineer Foundations.
 
----
-
-## 📍 Currently
-
-- Deepening **Go & Python** — just shipped `subtrack` v1.0, the first public piece of that pivot.
-- **Anthropic certified on MCP** (introductory + advanced courses).
-- Writing about backend engineering and AI tooling on [LinkedIn](https://es.linkedin.com/in/rubenjuarezperez9).
-
----
-
-## 📫 Reach me
-
-[LinkedIn](https://es.linkedin.com/in/rubenjuarezperez9) · rubenjpdev@outlook.com
+[LinkedIn](https://www.linkedin.com/in/rubenjpdev) · rubenjpdev@outlook.com
