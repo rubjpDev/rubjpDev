@@ -1,9 +1,9 @@
 # Hey, I'm Rubén 👋
 
 **Software engineer. Almost 5 years building distributed systems at enterprise scale.**
-Now pushing into **AI engineering**, multi agent development pipelines, MCP servers and deliberately pivoting my tooling toward **Python & Javascript**.
+Now pushing into **AI engineering**, multi agent development pipelines, MCP servers and deliberately pivoting my tooling toward **Python & JavaScript**.
 
-I'm looking for end to end ownership where backend decisions shape the product, not just close tickets.
+I own what I build, from how it holds up under load to whether it solves the problem it was built for. Now I'm holding AI systems to the same bar: tested, observable and cheap enough to run.
 
 ---
 
@@ -21,22 +21,21 @@ I'm looking for end to end ownership where backend decisions shape the product, 
 
 ## 🧰 Stack
 
-![Java](https://img.shields.io/badge/Java_8--21-437291?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat&logo=springboot&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Java 8-21](https://img.shields.io/badge/Java_8--21-437291?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot 3](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat&logo=springboot&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat&logo=redhatopenshift&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat&logo=redhatopenshift&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Dynatrace](https://img.shields.io/badge/Dynatrace-1496FF?style=flat&logo=dynatrace&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
@@ -47,7 +46,7 @@ I'm looking for end to end ownership where backend decisions shape the product, 
 ## 📍 Currently
 
 - Just shipped **`k0ntrol` 0.1.0** to PyPI: `uv tool install "k0ntrol-cli[openai]"`.
-- Deepening **Go & Python**: `subtrack` (Go) and `k0ntrol` (Python) are the public side of that pivot.
+- Deepening **Python & JavaScript**: `k0ntrol` is the public side of that pivot.
 - **Anthropic certified on MCP** (introductory + advanced courses).
 - Writing about backend engineering and AI tooling on [LinkedIn](https://www.linkedin.com/in/rubenjpdev).
 
