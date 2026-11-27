@@ -1,7 +1,7 @@
 # Hey, I'm Rubén 👋
 
-**Backend engineer. Almost 5 years building distributed Java systems at enterprise scale.**
-Now pushing into **AI augmented engineering**, multi agent development pipelines, MCP servers and deliberately pivoting my tooling toward **Go & Python**.
+**Software engineer. Almost 5 years building distributed systems at enterprise scale.**
+Now pushing into **AI engineering**, multi agent development pipelines, MCP servers and deliberately pivoting my tooling toward **Python & Javascript**.
 
 I'm looking for end to end ownership where backend decisions shape the product, not just close tickets.
 
